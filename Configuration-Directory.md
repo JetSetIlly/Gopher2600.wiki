@@ -31,6 +31,6 @@ In addition to above, the configuration directory can contain the following:
 
 * `setupDB` - Manually created and maintained for now, this file can be used to associate a ROM with console preparation and patch application.
 
-### Non-release Binary
+### For Non-release Versions
 
-For non-release binaries (see [[Compilation]]) the location of the configuration directory is `.gopher2600` in the current working directory. This applies to all platforms.
+For non-release versions of the emulator (see [[Compilation]]) the location of the configuration directory is `.gopher2600` in the current working directory. This applies to all platforms.
