@@ -1,0 +1,1 @@
+Gopher2600 is an emulator for the Atari 2600 console. This wiki provides documentation and instruction for the user of the emulator.
