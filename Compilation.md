@@ -43,3 +43,5 @@ The "release" Go build tag controls the location of the configuration files to b
 For non-release binaries the configuration directory is always the ".gopher2600" folder in the current working directory.
 
 For release binaries the configuration directory depends on the operating system the emulator is running on.
+
+See [[Configuration Directory]] for details.
