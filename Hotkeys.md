@@ -15,6 +15,10 @@ The following only work in play mode.
 
 * `Esc` Quit (unless ROM selector is open)
 * `F7` FPS Indicator
+* `Shift Left Arrow` [[Rewind|Rewinding]]
+* `Shift Right Arrow` [[Fast forward|Rewinding]]
+
+In the [[Debugger]] the `Esc` key has a special operation that causes the run state and the capture state of the emulation to be toggled simultaneously. This is useful when wanting to move the emulation forward and to issue user input.
 
 ### Switching between Debugger and Play Mode
 
