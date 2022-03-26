@@ -4,7 +4,7 @@ In all cases, emulated hand controllers can be used through the use of your comp
 
 The other important input device for the Atari2600 is the `front panel`. This refers to the switches that can be seen on the console itself. The front panel is also controlled through your computer's keyboard or for some of the switches, through a hardware game controller.
 
-### Joytick
+### Joystick
 
 The joystick is the most common control method for `Atari 2600` games. The
 left-side player is controlled with the following keys.
