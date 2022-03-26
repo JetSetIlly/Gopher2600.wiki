@@ -25,7 +25,7 @@ Gopher2600 also supports [[Supercharger]] tapes.
 The last two formats often make use of the `ARM7TDMI` coprocessor as found in
 the `Harmony` cartridge and are fully supported by Gopher2600.
 
-Also supported is [[MovieCart]] and [[PlusROM]].
+Also supported is [[Movie Cart]] and [[PlusROM]].
 
 ### Known Missing
 
