@@ -9,7 +9,7 @@ The first group of hotkeys will work in both play mode and the debugger.
 * `Scroll Lock` Toggle mouse capture (`F14` on some keyboards)
 * `Pause` Pause/Resume emulation (`F15` on some keyboard)
 * `Tab` Open the ROM selector
-* `Ctrl Tab` or `Shift R` will reload the current ROM
+* `Ctrl Tab` or `Ctrl R` will reload the current ROM
 
 The following only work in play mode. 
 
